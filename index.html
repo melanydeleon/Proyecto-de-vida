@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Vida - Melany Ayde de León Yanes</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Playfair+Display:wght@700&family=Pacifico&family=Poppins:wght@600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #9b4dca; /* Color morado */
+            color: white;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth; /* Desplazamiento suave */
+        }
+
+        /* Estilo del encabezado */
+        header {
+            text-align: center;
+            padding: 30px;
+            background-color: #6a2a89; /* Morado más oscuro */
+            opacity: 0;
+            animation: fadeIn 2s forwards; /* Efecto de aparición */
+        }
+        header h1 {
+            font-family: 'Pacifico', cursive; /* Fuente de estilo manuscrita */
+            font-size: 3.5rem;
+            margin: 0;
+        }
+
+        /* Sección general */
+        section {
+            padding: 20px;
+            opacity: 0;
+            transform: translateY(50px);
+            animation: slideUp 1s forwards;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif; /* Fuente de título elegante */
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .content {
+            background-color: #6a2a89; /* Fondo morado para el contenido */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            animation: fadeInContent 1.5s forwards;
+        }
+
+        .content p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            font-family: 'Roboto', sans-serif; /* Fuente más legible para el cuerpo */
+        }
+
+        /* Animaciones */
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            0% { opacity: 0; transform: translateY(50px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInContent {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        /* Efecto de sombra en los títulos */
+        .section-title:hover {
+            text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.8);
+        }
+
+        /* Estilo del pie de página */
+        footer {
+            text-align: center;
+            background-color: #6a2a89;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Botones de desplazamiento */
+        .scroll-button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #6a2a89;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+            transition: background-color 0.3s;
+            font-family: 'Poppins', sans-serif; /* Fuente moderna para los botones */
+        }
+
+        .scroll-button:hover {
+            background-color: #9b4dca;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Proyecto de Vida - Melany Ayde de León Yanes</h1>
+    </header>
+
+    <!-- Botón de desplazamiento -->
+    <a href="#instituto" class="scroll-button">Ver Proyecto</a>
+
+    <!-- Sección del Instituto -->
+    <section id="instituto">
+        <div class="content">
+            <h2 class="section-title">Instituto:</h2>
+            <p>Instituto Profesional de Computación</p>
+        </div>
+    </section>
+
+    <!-- Sección de Carrera -->
+    <section id="carrera">
+        <div class="content">
+            <h2 class="section-title">Carrera que curso:</h2>
+            <p>Bachillerato en Ciencias y Letras con Orientación en Computación</p>
+        </div>
+    </section>
+
+    <!-- Sección de Metas y Objetivos -->
+    <section id="metas">
+        <div class="content">
+            <h2 class="section-title">Metas y Objetivos Personales:</h2>
+            <p>Mi objetivo principal es continuar mis estudios en el área de la computación, especializándome en programación y desarrollo de software. Busco adquirir experiencia práctica en el mundo laboral mediante prácticas profesionales y proyectos independientes.</p>
+            <p>A largo plazo, mi meta es trabajar en una empresa tecnológica reconocida y continuar mi formación con estudios de especialización y una posible maestría en ciencias de la computación.</p>
+        </div>
+    </section>
+
+    <!-- Sección de Logros y Experiencias -->
+    <section id="logros">
+        <div class="content">
+            <h2 class="section-title">Logros y Experiencias:</h2>
+            <p>A lo largo de mi educación secundaria y en el Instituto Profesional de Computación, he aprendido diversas herramientas y lenguajes de programación, como Python, Java y HTML/CSS. He trabajado en varios proyectos en equipo, lo que me ha permitido desarrollar habilidades de colaboración y resolución de problemas.</p>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2025 Melany Ayde de León Yanes | Proyecto de Vida</p>
+    </footer>
+
+</body>
+</html>
